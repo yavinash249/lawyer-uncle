@@ -381,7 +381,7 @@ body {
 }
 
 .footer p {
-    color: #555;
+    color: #000000;
     font-size: clamp(0.75rem, 2vw, 0.875rem);
     word-wrap: break-word;
 }

@@ -17,7 +17,7 @@
             <p class="header-subtitle">Professional Legal Representation & Advisory</p>
         </div>
     </header>
-//this is comment to check it is updated or not
+
     <!-- Main Content -->
     <main class="main">
         <div class="container">
@@ -152,8 +152,11 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>© 2025 Suresh R Upadhyay. Professional Legal Services. All rights reserved.</p>
+            <p>© <span id="current-year"></span>  Suresh R Upadhyay. Professional Legal Services. All rights reserved.</p>
         </div>
     </footer>
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
 </body>
 </html>
